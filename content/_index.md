@@ -17,7 +17,8 @@ My advisor is [Maria Gouskova](https://www.gouskova.com)
 **Currently, I mostly think about**:\
 Representation of phonological exceptionality\
 Conditions on contextual allomorphy\
-Locality of A- and A'-movement in Russian
+Locality of A- and A'-movement in Russian\
+Restrictions on scope-taking
 
 <div class="about-contact">
 Contact me at dk4981-at-nyu-dot-edu

@@ -71,7 +71,7 @@ Russian _tough_-constructions involve A-movement.
 + [Revisionist desires](/academic/papers/desire.pdf)\
 Patterns of restricted desires in false-belief contexts requires the question-sensitive formal tools used for revisionist attitudes. Overgeneration worries are tackled by a constraint that only the questions settled in the local context may be used for revision
 
-+ [Russian positive polarity disjunction](/academic/papers/ppi_paper.pdf)\
++ [Russian positive polarity disjunction](/academic/papers/ppi.pdf)\
 Russian simplex disjunction shows positive polarity behavior due to competition with simplex conjunction, which shows homogeneity effects. Two cases where the conjunctive alternative ``breaks down'' provide evidence for it.
 
 + [Semantics restrictions on meta-questions in Russian](/academic/talks/mmq.pdf) (with Petr Rossyaykin)\
