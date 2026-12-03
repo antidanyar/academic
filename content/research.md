@@ -58,8 +58,8 @@ Cyclic linearization overgenerates salvation by deletion configurations observed
 - [Subject-object inversion in Russian](/academic/talks/fasl_ovs_poster.pdf) (with Ivan Kalyakin, Maria Berkovich)\
 Russian OVS inversion involves demotion of the external argument. The A-minimality puzzle posed by inversion is thus circumvented via Spec-to-Spec anti-locality. We also show that A-minimality obtains for ditransitives: movement of internal argument over the applied argument is impossible if the applied argument raises to subject.
 
-- [Reconstruction in Russian long-distance scrambling](/academic/papers/scrambling.pdf) (with Viktoria Zhukova)\
-Russian long-distance scrambling obligatorily reconstructs for quantificational scope. We show that this observation explains why it is unable to feed short wh-movement.
+- [Reconstruction in Russian long-distance scrambling](/academic/papers/scrambling.pdf)\
+Russian long-distance scrambling obligatorily reconstructs for quantificational scope. I discuss the facts in relation to similar findings in Hindi and conclude that a semantic reconstruction account of Poole and Keine (2024) does not suffice.
 
 - [Russian _tough_-movement](/academic/papers/tough.pdf)\
 Russian _tough_-constructions involve A-movement.
@@ -74,7 +74,7 @@ Patterns of restricted desires in false-belief contexts requires the question-se
 + [Russian positive polarity disjunction](/academic/papers/ppi.pdf)\
 Russian simplex disjunction shows positive polarity behavior due to competition with simplex conjunction, which shows homogeneity effects. Two cases where the conjunctive alternative ``breaks down'' provide evidence for it.
 
-+ [Semantics restrictions on meta-questions in Russian](/academic/talks/mmq.pdf) (with Petr Rossyaykin)\
++ [Pragmatic restrictions on meta-questions in Russian](/academic/papers/ac2026.pdf) (with Petr Rossyaykin)\
 Russian employs morphological marking of meta-questions, making it easy to study their restrictions. The current generalization is that MQs cannot target use-conditional content.
 
 + [Meta-meta-questions in Russian](/academic/papers/metameta.pdf)\

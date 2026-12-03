@@ -5,25 +5,21 @@ draft: false
 
 {{< collapse title="Selected recent works" open="true">}} 
 
-+ [The role of alternatives in PPI licensing: a case study of Russian simplex disjunction ili](ppi.pdf)\
-Ms. NYU
-
-+ [Reduplication without syllable copying](GK_syllable_copying.pdf)\
-With [Maria Gouskova](https://gouskova.com) (NYU)\
-Ms. NYU
-
-
 + [Russian kak meta-questions: resistance and the truth-/use-conditional divide](ac2026.pdf)\
 With Petr Rossyaykin (Lomonosov Moscow State University)\
-To appear, Proceedings of the Amsterdam Colloquium 2026
+Proceedings of the Amsterdam Colloquium 2026
+
++ [The role of alternatives in PPI licensing: a case study of Russian simplex disjunction ili](ppi.pdf)\
+Submitted to Journal of Semantics
+
++ [Fission and portmanteau exponence produce apparent non-local allomorphy in Modern Irish verbs and beyond](irish.pdf)\
+Submitted to Natural Language and Linguistic Theory
 
 + [Morpheme structure phonotactics: a categorical model for morpho-phonological productivity in Russian vowel-zero alternations](scil2026.pdf)\
 Proceedings of Society for Computation in Linguistics 2026
 {{< /collapse >}}
 
 {{< collapse title="To appear">}} 
-+ [Morpheme structure phonotactics: a categorical model for morpho-phonological productivity in Russian vowel-zero alternations](scil2026.pdf)\
-Proceedings of Society for Computation in Linguistics 2026
 
 + [Experimental evidence for argument ellipsis as the only derivation of Russian verb-stranding constructions](fasl_final.pdf)\
   w/ Pavel Rudnev (HSE University)\
@@ -32,6 +28,15 @@ Proceedings of Society for Computation in Linguistics 2026
  + [Illicit LBE in Russian sluicing: rescue by deletion (of linearization statements)](wccfl43.pdf)\
   w/ Ivan Kalyakin (ILS RAS)\
   WCCFL 43 Proceedings
+{{< /collapse >}}
+
+{{< collapse title="2026">}} 
++ [Russian kak meta-questions: resistance and the truth-/use-conditional divide](ac2026.pdf)\
+With Petr Rossyaykin (Lomonosov Moscow State University)\
+Proceedings of the Amsterdam Colloquium 2026
+
++ [Morpheme structure phonotactics: a categorical model for morpho-phonological productivity in Russian vowel-zero alternations](scil2026.pdf)\
+Proceedings of Society for Computation in Linguistics 2026
 {{< /collapse >}}
 
 {{< collapse title="2025">}} 
@@ -62,13 +67,17 @@ Proceedings of Society for Computation in Linguistics 2026
 
 {{< collapse title="Manuscripts">}} 
 
++ [Fission and portmanteau exponence produce apparent non-local allomorphy in Modern Irish verbs and beyond](irish.pdf)\
+Submitted to Natural Language and Linguistic Theory
+
++ [The role of alternatives in PPI licensing: a case study of Russian simplex disjunction ili](ppi.pdf)\
+Submitted to Journal of Semantics
+
 + [Reduplication without syllable copying](GK_syllable_copying.pdf)\
-With Maria Gouskova
+With Maria Gouskova (NYU)\
+Submitted
 
 + [A structural ambiguity account for non-local allomorphy and *ABA violations using complex affixes](complexaffix.pdf)\
-Under revision
-
-+ Role of alternatives in PPI licensing: a case study of Russian plain disjunction ili\
 Under revision
 
 + Terek Kumyk copulas require reference to spans in Vocabulary Insertion rules\
