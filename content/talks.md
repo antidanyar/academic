@@ -5,15 +5,19 @@ draft: false
 
 {{< collapse title="Upcoming & recent talks" open="true">}} 
 
++ [Russian kak meta-questions: resistance and the truth-/use-conditional divide](ac2026_slides.pdf)\
+With Petr Rossyaykin (Lomonosov Moscow State University)\
+Amsterdam Colloquium 2026
+
 + [Deriving boundary-sensitive (morpho-)phonological activity from cyclic feature-filling](nels2026.pdf)\
 w/ Charles Reiss (Concordia)\
 @ NELS 57, October 2026
 
+{{< collapse title="2026">}} 
+
 + [Morpheme structure phonotactics: a categorical model for morpho-phonological productivity in Russian vowel-zero alternations](scil26_slides.pdf)\
 @ Society for Computation in Linguistics, July 2026
 {{< /collapse >}}
-
-{{< collapse title="2026">}} 
 
 + [Salvation by deletion in Russian LBE](mit_sluicing_May26.pdf)\
 w/ Ivan Kalyakin (ILS RAS)\

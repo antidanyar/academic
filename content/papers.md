@@ -5,15 +5,15 @@ draft: false
 
 {{< collapse title="Selected recent works" open="true">}} 
 
++ [Fission and portmanteau exponence produce apparent non-local allomorphy in Modern Irish verbs and beyond](irish.pdf)\
+Under revision for Natural Language and Linguistic Theory
+
++ [The role of alternatives in PPI licensing: a case study of Russian simplex disjunction ili](ppi.pdf)\
+Resubmitted to Journal of Semantics
+
 + [Russian kak meta-questions: resistance and the truth-/use-conditional divide](ac2026.pdf)\
 With Petr Rossyaykin (Lomonosov Moscow State University)\
 Proceedings of the Amsterdam Colloquium 2026
-
-+ [The role of alternatives in PPI licensing: a case study of Russian simplex disjunction ili](ppi.pdf)\
-Submitted to Journal of Semantics
-
-+ [Fission and portmanteau exponence produce apparent non-local allomorphy in Modern Irish verbs and beyond](irish.pdf)\
-Submitted to Natural Language and Linguistic Theory
 
 + [Morpheme structure phonotactics: a categorical model for morpho-phonological productivity in Russian vowel-zero alternations](scil2026.pdf)\
 Proceedings of Society for Computation in Linguistics 2026

@@ -15,10 +15,10 @@ I'm a 3rd year grad student at [NYU Linguistics](https://as.nyu.edu/departments/
 My advisor is [Maria Gouskova](https://www.gouskova.com)
 
 **Currently, I mostly think about**:\
-Representation of phonological exceptionality\
+Morpho-phonological representations\
 Conditions on contextual allomorphy\
-Locality of A- and A'-movement in Russian\
-Restrictions on scope-taking
+Locality of A- and A'-movement\
+Semantics-pragmatics interface
 
 <div class="about-contact">
 Contact me at dk4981-at-nyu-dot-edu

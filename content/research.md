@@ -17,8 +17,6 @@ Underspecification theories of exceptionality are compatible with the results of
 - [Cyclicity and exceptionality](/academic/papers/nels2026.pdf) (with Charles Reiss)\
 Underspecification theories, when combined with cyclic application of phonological rules, make right predictions for exceptional processes that are also conditioned by morphosyntactic structure.
 
-- [Ms. on derived environment effects](/academic/papers/npa.pdf)\
-Underspecification theories, when combined with morpheme structure constraints, generate the full typology of exceptional derived environment-sensitive processes without struggling to generate any individual grammar.
 {{< /collapse >}}
 
 {{< collapse title="Structural locality in allomorphy">}}  
