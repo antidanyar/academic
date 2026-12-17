@@ -7,7 +7,7 @@ draft: false
     image="Kasenov.jpg"
     alt="Portrait of Daniar Kasenov"
     english="['dæniər kə'sɛnəv]"
-    russian="[dʲənʲi'jar kʲa'sʲenʲəf]"
+    russian="[dʲənʲi'jar kʲa'sʲenəf]"
 >}}
 
 **Hi! My name is Daniar Kasenov.**\
