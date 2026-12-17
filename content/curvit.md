@@ -3,7 +3,7 @@ title: "My curriculum vitae"
 draft: false
 ---
 
-[Here is my CV](curvit.pdf). Last update: May 2026. A short version:
+[Here is my CV](curvit.pdf). Last update: Dec 2026. A short version:
 
 * 2024--2029: PhD program at [NYU Linguistics](https://as.nyu.edu/departments/linguistics.html) in New York, NY, United States
 	* where I work on [various topics](/academic/research), mostly related to natural language morphosyntax
